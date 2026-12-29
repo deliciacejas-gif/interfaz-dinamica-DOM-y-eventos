@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de productos</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <main class="contenedor">
+    <h1>Mis productos</h1>
+
+    <form id="form-producto" class="formulario">
+        <input type="text" id="input-nombre"placeholder="Nombre del producto" required>
+        <input type="number" id="input-precio"placeholder="Precio" required>
+        <input type="number" id="input-cantidad"placeholder="Cantidad" required>
+        <button type ="submit">Agregar producto</button>
+    </form>
+    <p id="mensaje" class="mensaje"></p>
+    <ul id="lista-productos" class="lista"></ul>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>
